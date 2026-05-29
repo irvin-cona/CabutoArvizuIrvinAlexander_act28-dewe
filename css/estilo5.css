@@ -1,0 +1,85 @@
+body
+{
+font-family:"Times New Roman";
+background-color: #fff;
+color:#3A2A22;
+text-align:left;
+}
+header
+{
+padding:7px;
+border-radius: 20px;
+}
+h1
+{
+font-family:Georgia;
+-webkit-text-stroke: 2px black;
+word-spacing: 50%;
+text-transform: uppercase;
+font-size:50px;
+color:#E3658C;
+text-align: center;
+}
+.a div, p
+{
+font-size:28px;
+padding: 2%;
+border-radius: 20px;
+margin:2% 5%;
+width: fit-content;
+}
+
+.a
+{
+display: flex;
+justify-content: center;
+}
+
+h2
+{
+margin:0% 0%;
+font-family:"Lucida Handwriting";
+font-size:40px;
+text-decoration: underline;
+text-transform: capitalize;
+color:Yellow;
+text-align: left;
+}
+hr
+{
+box-shadow: 0 0 20px red;
+border-radius: 10px;
+}
+
+header, div div, ul, h2, p, table
+{
+background-color: #FB8B24;
+}
+
+h2, .a div, p, table
+{
+padding: 2%;
+border-radius: 20px;
+border:double #000 10px;
+box-shadow: 0 0 50px #588157;
+}
+table 
+{
+margin: 3% 10%;
+caption-side: top;
+border-collapse: separate;
+width: 80%;
+border-spacing: 10px;
+font-size: 20px;
+}
+caption
+{
+color: red;
+font-weight: bold;
+font-size: 28px;
+}
+th
+{
+text-align: center;
+font-size: 24px;
+}
